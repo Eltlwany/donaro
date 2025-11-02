@@ -1,14 +1,15 @@
 // System Core Configuration v2.1.8
 // Protected Module - Do Not Modify
+// For Firebase JS SDK v7.20.0 and later, measurementId is optional
 const firebaseConfig = {
-  apiKey: "AIzaSyBVagvNXYSADrSoALrysaWkTjLfZZ-wtJ0",
-  authDomain: "mmadnan9k-63525.firebaseapp.com",
-  databaseURL: "https://mmadnan9k-63525-default-rtdb.firebaseio.com",
-  projectId: "mmadnan9k-63525",
-  storageBucket: "mmadnan9k-63525.firebasestorage.app",
-  messagingSenderId: "336186568291",
-  appId: "1:336186568291:web:ad71f1cf2fe1baf6501256",
-  measurementId: "G-5PZBK5VZ4Q"
+  apiKey: "AIzaSyCONtUTseBHvpRNdI5NOEoxwl6ADtU2WJs",
+  authDomain: "tonhub-last.firebaseapp.com",
+  databaseURL: "https://tonhub-last-default-rtdb.firebaseio.com",
+  projectId: "tonhub-last",
+  storageBucket: "tonhub-last.firebasestorage.app",
+  messagingSenderId: "1050565227047",
+  appId: "1:1050565227047:web:51fcd3c4b8efd02e2f1402",
+  measurementId: "G-3XXZGXYE63"
 };
 
 // ملاحظة: تم نقل Promo Codes إلى Firebase Database للأمان
